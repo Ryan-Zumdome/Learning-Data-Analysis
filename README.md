@@ -1,0 +1,13 @@
+# Learning Data Analytics
+
+Applying different data analytics techniques in excel using the data analysis toolpak
+
+//Add
+
+- What is being analyzed ...
+- What analysis techniques were used ...
+- Overall takeaways ...
+
+//Add
+
+- Future steps ...
